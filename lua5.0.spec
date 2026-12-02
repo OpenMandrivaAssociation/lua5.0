@@ -5,7 +5,7 @@
 Summary:	Powerful, light-weight programming language
 Name:		lua5.0
 Version:	5.0.3
-Release:	11
+Release:	12
 License:	MIT
 URL:		https://www.lua.org/
 Group:		Development/Other
