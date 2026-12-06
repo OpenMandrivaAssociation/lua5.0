@@ -95,10 +95,10 @@ This package contains the headers and development files for lua.
 %prep
 %setup -q -n lua-%{version}
 
-%patch0 -p1
-%patch1 -p1
-%patch2 -p1
-%patch3 -p0 -b .soname
+%patch 0 -p1
+%patch 1 -p1
+%patch 2 -p1
+%patch 3 -p0 -b .soname
 
 %build
 
